@@ -1,0 +1,79 @@
+#### ✔️ Get operations for account
+<details><summary>Example</summary>
+
+```graphql
+query($id: AccountID!) {
+  account(id: $id) {
+    id
+    operations(last: 10) {
+      nodes {
+        id
+        kind
+        dateTime
+      }
+    }
+  }
+}
+```
+</details>
+
+<details><summary>Example (with operation details)</summary>
+
+```graphql
+query($id: AccountID!) {
+  account(id: $id) {
+    id
+    operations(last: 10) {
+      pageInfo {
+        startCursor
+        endCursor
+      }
+      nodes {
+        id
+        kind
+        dateTime
+        ... on PaymentOperation {
+          sourceAccount {
+            id
+          }
+          destination {
+            id
+          }
+          asset {
+            code
+            issuer {
+              id
+            }
+          }
+          amount
+        }
+      }
+    }
+  }
+}
+```
+</details>
+
+#### 🕦 Get top 10 holders for account (#155)
+<details><summary>Example</summary>
+
+```graphql
+query($asset: AssetID!) {
+  asset(id: $asset) {
+    id
+    code
+    issuer {
+      id
+    }
+    balances(last: 10) {
+      nodes {
+        account {
+          id
+        }
+        balance
+      }
+    }
+  }
+}
+```
+</details>
