@@ -54,7 +54,7 @@ query($id: AccountID!) {
 ```
 </details>
 
-#### 🕦 Get top 10 holders for account (#155)
+#### 🕦 Get top 10 holders for account ([#155](/astroband/astrograph/pull/155))
 <details><summary>Example</summary>
 
 ```graphql
