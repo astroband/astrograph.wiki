@@ -1,4 +1,6 @@
-#### ✔️ Get operations for account
+### ✔️ Supported
+
+#### Get operations for account
 <details><summary>Example</summary>
 
 ```graphql
@@ -54,7 +56,9 @@ query($id: AccountID!) {
 ```
 </details>
 
-#### 🕦 Get top 10 holders for account ([#155](/astroband/astrograph/pull/155))
+### 🕦 In progress
+
+#### Get top 10 holders for account ([#155](/astroband/astrograph/pull/155))
 <details><summary>Example</summary>
 
 ```graphql
@@ -78,6 +82,8 @@ query($asset: AssetID!) {
 ```
 </details>
 
-#### 🕐 Filter transactions by memo ([#97](/astroband/astrograph/issues/97))
+### In orbit
 
-#### 🕐 Filter accounts by data entry key/value ([#157](/astroband/astrograph/issues/157))
+#### Filter transactions by memo ([#97](/astroband/astrograph/issues/97))
+
+#### Filter accounts by data entry key/value ([#157](/astroband/astrograph/issues/157))
