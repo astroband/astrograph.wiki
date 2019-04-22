@@ -77,3 +77,5 @@ query($asset: AssetID!) {
 }
 ```
 </details>
+
+#### 🕐 Filter transactions by memo ([#97](/astroband/astrograph/issues/97))
