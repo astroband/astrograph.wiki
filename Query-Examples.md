@@ -79,3 +79,5 @@ query($asset: AssetID!) {
 </details>
 
 #### 🕐 Filter transactions by memo ([#97](/astroband/astrograph/issues/97))
+
+#### 🕐 Filter accounts by data entry key/value ([#157](/astroband/astrograph/issues/157))
