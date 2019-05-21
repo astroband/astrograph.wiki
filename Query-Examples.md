@@ -101,6 +101,7 @@
 
 - Get assets issued by the account ([#159](/astroband/astrograph/pull/159))
   <details><summary>Example</summary>
+
   ```graphql
     {
       account(id: "GBSTRUSD7IRX73RQZBL3RQUH6KS3O4NYFY3QCALDLZD77XMZOPWAVTUK") {
