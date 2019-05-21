@@ -79,7 +79,25 @@
   ```
   </details>
 
+- Filter accounts by data entry key/value ([#157](/astroband/astrograph/issues/157))
+  <details><summary>Example</summary>
+
+  ```graphql
+  query {
+    accounts(
+      data: {
+        name: "foo",
+        value: "bar"
+      },
+      first: 5
+    ) {   
+      nodes {
+        id
+      }
+    }
+  }
+  ```
+  </details>
 ### 🕦 In orbit
 
 - Filter transactions by memo ([#97](/astroband/astrograph/issues/97))
-- Filter accounts by data entry key/value ([#157](/astroband/astrograph/issues/157))
