@@ -79,7 +79,7 @@
   ```
   </details>
 
-- Filter accounts by data entry key/value ([#157](/astroband/astrograph/issues/157))
+- Filter accounts by data entry key/value ([#164](/astroband/astrograph/pull/164))
   <details><summary>Example</summary>
 
   ```graphql
