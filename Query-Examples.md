@@ -124,6 +124,31 @@ you experience any problems.
   ```
   </details>
 
+- Find payment paths ([#170](/astroband/astrograph/pull/170))
+  <details><summary>Query</summary>
+
+  ```
+  {
+    findPaymentPaths(
+      sourceAccountID: "GA4DMQ3VSHIVROQ42PJVJOD7X4PYT5BXAWV672CAWOWIADXC3RGZEOMZ",
+      destinationAsset: "ETH-GCNSGHUCG5VMGLT5RIYYZSO7VQULQKAJ62QA33DBC5PPBSO57LFWVV6P",
+      destinationAmount: "3.5647"
+    ) {
+      sourceAsset {
+        id
+      }
+      destinationAsset {
+        id
+      }
+      sourceAmount
+      path {
+        id
+      }
+    }
+  }
+  ```
+  </details>
+
 - Subscribe to new ledgers
   <details><summary>Query</summary>
 
